@@ -2,11 +2,11 @@
 
 The goal of this project is to provide an example on how to use [5T for 5G features](https://news.developer.nvidia.com/new-real-time-smartnic-technology-5t-for-5g) through the DPDK library. To understand the terminology and acronyms, please refer to the [ORAN standard](https://www.o-ran.org)):
 
-5T for 5G constains two applications: 
+5T for 5G contains two applications: 
 * Generator: simulates two O-RUs sending O-RAN formatted U-plane packets using different slot durations
 * Receiver: simulates an O-DU which is capable to receive O-RAN CUS U-plane packets and distinguish the data flows coming from the two O-RUs
 
-Please note that main goal of these applications is not to showcase performance, but to demonstrate how to enable 5T for 5G features in you application.
+Please note that main goal of these applications is not to showcase performance, but to demonstrate how to enable 5T for 5G features in your application.
 
 ### Generator
 
@@ -100,7 +100,7 @@ rte_pktmbuf_pool_create_extbuf();
    sudo mlxconfig -d <NIC Bus Id> s ACCURATE_TX_SCHEDULER=1
    ```
 
-   Please reser the NIC FW for the changes to take effect:
+   Please reset the NIC FW for the changes to take effect:
    ```
    sudo mlxfwreset -d <NIC Bus Id> --yes --level 3 r
    ```
